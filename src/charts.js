@@ -88,8 +88,8 @@ export function ranking(S, {focus}, width) {
   const show = name => {
     card.replaceChildren(
       el("div", "name", name === "Control" ? "Neutral description" : name),
-      el("p", "description", messages[name].description),
-      el("div", "source", "Description from the study's supplementary materials.")
+      el("p", "description", messages[name].description)
+      // el("div", "source", "Description from the study's supplementary materials.")
     );
   };
   const fallback = focus[0] ?? "Control";
